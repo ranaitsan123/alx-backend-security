@@ -1,0 +1,7 @@
+django
+django-ipware
+django-ratelimit
+redis
+celery
+django-redis
+requests
